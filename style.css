@@ -1,0 +1,65 @@
+body{
+    margin: 0;
+    
+}
+.divH{
+    background-color: #16151C;
+    width: 100%;
+    height: 610px;
+    
+    display: flex;
+    flex-direction: column;
+    
+    align-items: center;
+}
+
+.headerMain{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding-top: 25px;
+}
+header{
+    width: 1200px;
+    height: 60px;
+    background-color: #22202A;
+    border-radius: 30px;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 10px;
+    padding-right: 10px;
+    align-items: center;
+}
+
+.bt1{
+    width: 120px;
+    height: 50px;
+    border-radius: 30px;
+    background-color: #22202A;
+    border: none;
+    color: white;
+    font-weight: 700;
+}
+
+.bt1:hover{
+    background-color: #553FBB;
+}
+
+.ka{
+    background-color: #553FBB;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ka h2{
+   font-family: "Changa One", sans-serif;
+  font-weight: 400;
+  font-size: 23px;
+  font-style: normal;
+}
+
