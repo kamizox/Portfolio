@@ -54,7 +54,7 @@ position: relative;
 }
 
 
-.profile img{
+.profile .profileImg{
   width: 350px;
   height: 400px;
   margin-left: 30px;
@@ -64,8 +64,7 @@ position: relative;
 .social{
 width: 24px;
 height: 300px;
-margin-top: 70px;
-margin-left: 40px;
+
 background-color: rgb(228, 228, 17);
 }
 
@@ -135,4 +134,13 @@ font-weight: 700;
   background-color: #16151C;
   bottom: 30px;   
   left: 90px;
+}
+
+.arrowIconImg{
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  color: white;
+  top: 30px;
+  left: 27px;
 }
